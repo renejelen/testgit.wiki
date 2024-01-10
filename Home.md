@@ -1,3 +1,4 @@
+## Welcome to the Snowboarding repository!
 ### WHAT IS SNOWBOARDING
 
 Snowboarding is a thrilling winter sport that involves descending snow-covered slopes on a single board. This exhilarating activity has gained immense popularity globally, attracting enthusiasts of all ages. The sport relies on the perfect harmony between the snowboarder, the snow, and the mountain.
