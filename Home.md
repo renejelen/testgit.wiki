@@ -18,3 +18,10 @@ Becoming part of the snowboarding community is an enriching experience. Engaging
 ### GETTING STARTED
 
 Embarking on your snowboarding journey requires dedication and practice. Start with the basics, such as learning how to balance on the board and make simple turns. Enroll in lessons or join snowboarding groups to receive guidance from experienced riders. Investing time in refining your skills will pave the way for unforgettable experiences on the slopes.
+
+### USEFUL LINKS
+
+* Snowboarding Beginner’s Guide
+* Snowboarding Techniques and Tips
+* Snowboard Gear Essentials
+* Snowboarding Safety Measures
