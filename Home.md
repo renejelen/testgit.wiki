@@ -21,7 +21,7 @@ Embarking on your snowboarding journey requires dedication and practice. Start w
 
 ### USEFUL LINKS
 
-* Snowboarding Beginner’s Guide
-* Snowboarding Techniques and Tips
-* Snowboard Gear Essentials
-* Snowboarding Safety Measures
+* [Snowboarding Beginner’s Guide](https://neversummer.com/blogs/snowboarding/snowboarding-tips-for-beginners)
+* [Snowboarding Techniques and Tips](https://www.rei.com/learn/expert-advice/intermediate-snowboarding-techniques-and-tips.html)
+* [Snowboard Gear Essentials](https://www.curated.com/journal/174003/things-every-snowboarder-should-bring-with-them-on-the-mountain)
+* [Snowboarding Safety Measures](https://kidshealth.org/en/teens/safety-snowboarding.html)
